@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #e9ecef;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#result-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 350px;
+    border-top: 8px solid #007bff;
+}
+
+h1 { color: #333; margin-bottom: 20px; font-size: 24px; }
+.data-row { 
+    font-size: 18px; 
+    margin: 10px 0; 
+    color: #555; 
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+.congrats {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.grade {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn-print {
+    margin-top: 25px;
+    padding: 10px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-print:hover { background-color: #0056b3; }
+
+
+@media print {
+    .btn-print { display: none; }
+    body { background: white; }
+    #result-card { box-shadow: none; border: 1px solid #ccc; }
+}
